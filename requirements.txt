@@ -1,0 +1,6 @@
+streamlit
+scikit-learn
+python-docx
+PyMuPDF
+reportlab
+requests
